@@ -1,0 +1,63 @@
+{
+  "name": "vscode-elnovarix",
+  "displayName": "Elnovarix",
+  "publisher": "elnovarix",
+  "description": "Elnovarix syntax, compiler diagnostics and source navigation",
+  "license": "MIT",
+  "version": "0.1.0",
+  "repository": "https://github.com/elnovarix/vscode-elnovarix",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onLanguage:elnovarix"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "Compiler diagnostics are disabled in untrusted workspaces."
+    }
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "elnovarix",
+        "aliases": [
+          "Elnovarix"
+        ],
+        "extensions": [
+          ".el"
+        ],
+        "configuration": "./language.json"
+      },
+      {
+        "id": "elnovarix-seed",
+        "aliases": [
+          "Elnovarix Seed"
+        ],
+        "extensions": [
+          ".eln"
+        ]
+      }
+    ],
+    "grammars": [
+      {
+        "language": "elnovarix",
+        "scopeName": "source.elnovarix",
+        "path": "./syntax.json"
+      },
+      {
+        "language": "elnovarix-seed",
+        "scopeName": "source.elnovarix.seed",
+        "path": "./seed.json"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test test.js"
+  }
+}

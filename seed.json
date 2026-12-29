@@ -1,0 +1,17 @@
+{
+  "scopeName": "source.elnovarix.seed",
+  "patterns": [
+    {
+      "name": "entity.name.function",
+      "match": "[:@][a-z]"
+    },
+    {
+      "name": "constant.numeric",
+      "match": "[0-9]+"
+    },
+    {
+      "name": "variable.other",
+      "match": "[a-zA-Z]"
+    }
+  ]
+}

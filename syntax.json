@@ -1,0 +1,33 @@
+{
+  "scopeName": "source.elnovarix",
+  "patterns": [
+    {
+      "name": "comment.line.number-sign",
+      "match": "#.*$"
+    },
+    {
+      "name": "keyword.control",
+      "match": "\\b(if|loop|ret)\\b"
+    },
+    {
+      "name": "storage.type",
+      "match": "\\b(fn|var|let|set)\\b"
+    },
+    {
+      "name": "support.function",
+      "match": "\\bput\\b"
+    },
+    {
+      "name": "constant.numeric",
+      "match": "\\b[0-9]+\\b"
+    },
+    {
+      "name": "entity.name.function",
+      "match": "\\b[a-z][a-z0-9]*(?=\\s*\\()"
+    },
+    {
+      "name": "keyword.operator",
+      "match": "[=+*<>-]"
+    }
+  ]
+}

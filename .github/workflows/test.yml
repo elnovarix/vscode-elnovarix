@@ -1,0 +1,15 @@
+name: Verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-2025
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: elnovarix/setup-elnovarix@8e4d40e244801cd7bc678acc77fd6d5d48b89de3
+      - shell: pwsh
+        run: node --test test.js
